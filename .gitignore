@@ -1,0 +1,28 @@
+﻿# Виртуальные окружения
+venv/
+ENV/
+env/
+.env
+
+# Байт-код Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи и базы данных
+*.log
+*.sqlite3
+*.db
+
+# ОС
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+python-telegram-bot
+requests
+python-dotenv
+beautifulsoup4
+langchain
+langchain-community
+langchain-core
+langsmith
+sentence-transformers
+chromadb
+pydantic
+numpy
+typing-extensions
+urllib3
+hf_xet
